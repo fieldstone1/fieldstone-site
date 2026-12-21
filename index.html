@@ -1871,6 +1871,9 @@ document.addEventListener('touchmove',function(e){
   var atTop=el.scrollTop<=0, atBottom=el.scrollTop+el.clientHeight>=el.scrollHeight-1;
   if(!scrollable||(atTop&&dy>0)||(atBottom&&dy<0)) e.preventDefault();
 },{passive:false});
+
+/* Links from outside this page (such as the 404 footer) open Important Disclosures with /#disclosures. */
+if(location.hash==='#disclosures') showPage('disclosures');
 </script>
 </body>
 </html>
