@@ -138,6 +138,21 @@ footer.site{background:var(--ink);color:var(--dawn);padding:48px 0 28px;font-siz
 .footer-col a:hover{opacity:1;text-decoration:underline;}
 .footer-word{font-family:'Fraunces',serif;font-style:italic;font-size:16px;color:var(--paper);margin-bottom:8px;display:block;}
 .footer-addr{font-size:12px;color:rgba(251,250,247,.55);line-height:1.7;margin-top:6px;}
+.footer-legal .disc-link{color:inherit;text-decoration:underline;cursor:pointer;}
+.footer-legal .disc-link:hover{color:var(--paper);}
+.disclosures-section{padding:56px 0 72px;}
+.disc-wrap{max-width:820px;}
+.disc-updated{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--brass);margin-bottom:28px;}
+.disc-block{padding:24px 0;border-top:1px solid var(--stone-deep);}
+.disc-block:last-child{border-bottom:1px solid var(--stone-deep);}
+.disc-block h3{font-family:'Fraunces',serif;font-weight:400;font-size:21px;color:var(--ink);margin-bottom:10px;}
+.disc-block p{font-size:14.5px;line-height:1.75;color:var(--ink-soft);margin-bottom:10px;}
+.disc-block p:last-child{margin-bottom:0;}
+.disc-block a{color:var(--forest);border-bottom:1px solid var(--forest);}
+.disc-note{font-size:12.5px;line-height:1.7;color:var(--ink-soft);max-width:78ch;margin-top:22px;}
+.disc-note a{color:var(--forest);border-bottom:1px solid var(--forest);cursor:pointer;}
+.ticker-section .disc-note{margin:18px 0 0;}
+@media(max-width:760px){.disclosures-section{padding:40px 0 52px;}.disc-block h3{font-size:19px;}}
 .footer-legal{border-top:1px solid rgba(156,122,60,.3);padding-top:22px;font-size:11.5px;color:rgba(251,250,247,.55);line-height:1.7;}
 .footer-legal p{margin:0 0 8px;}
 @media(max-width:760px){.footer-grid{grid-template-columns:1fr;gap:24px;}}
@@ -751,9 +766,9 @@ img,video{max-width:100%;height:auto;}
     <div class="footer-grid">
       <div class="footer-col"><span class="footer-word">Fieldstone Advisory</span><p>An independent, fee-only portfolio management firm based in Austin, Texas.</p><div class="footer-addr">5209 Burnet Road, Suite 200<br>Austin, TX 78756</div></div>
       <div class="footer-col"><h4>Site</h4><a onclick="showPage('home')" style="cursor:pointer">Home</a><a onclick="showPage('about')" style="cursor:pointer">About</a><a onclick="showPage('portfolio')" style="cursor:pointer">Portfolio Management</a><a onclick="showPage('planning')" style="cursor:pointer">Planning</a><a onclick="showPage('insights')" style="cursor:pointer">Insights</a><a onclick="showPage('resources')" style="cursor:pointer">Partners</a><a onclick="showPage('contact')" style="cursor:pointer">Contact</a></div>
-      <div class="footer-col"><h4>Disclosures</h4><a href="assets/disclosures/fieldstone-form-adv-part-2a-2b.pdf" target="_blank" rel="noopener">Form ADV Part 2A &amp; 2B</a><a href="assets/disclosures/fieldstone-privacy-policy.pdf" target="_blank" rel="noopener">Privacy Policy</a><a href="mailto:noah@fieldstone-advisory.com">noah@fieldstone-advisory.com</a></div>
+      <div class="footer-col"><h4>Disclosures</h4><a onclick="showPage('disclosures')" style="cursor:pointer">Important Disclosures</a><a href="assets/disclosures/fieldstone-form-adv-part-2a-2b.pdf" target="_blank" rel="noopener">Form ADV Part 2A &amp; 2B</a><a href="assets/disclosures/fieldstone-privacy-policy.pdf" target="_blank" rel="noopener">Privacy Policy</a><a href="mailto:noah@fieldstone-advisory.com">noah@fieldstone-advisory.com</a></div>
     </div>
-    <div class="footer-legal"><p>Fieldstone Advisory, LLC is a registered investment adviser in the State of Texas. Registration does not imply a certain level of skill or training. This website is for informational purposes only and does not constitute investment, legal, or tax advice. Actual timelines and steps may vary based on individual circumstances.</p><p>&copy; 2026 Fieldstone Advisory, LLC. All rights reserved.</p></div>
+    <div class="footer-legal"><p>Fieldstone Advisory, LLC is a registered investment adviser in the State of Texas. Registration does not imply a certain level of skill or training. This website is for general information only. It is not an offer to sell or a solicitation of an offer to buy any security, and it is not personalized investment, legal, accounting, or tax advice. See <a class="disc-link" onclick="showPage('disclosures')">Important Disclosures</a>.</p><p>&copy; 2026 Fieldstone Advisory, LLC. All rights reserved.</p></div>
   </div>
 </footer>
 </div>
@@ -910,13 +925,13 @@ img,video{max-width:100%;height:auto;}
       </div>
       <div class="footer-col">
         <h4>Disclosures</h4>
-        <a href="assets/disclosures/fieldstone-form-adv-part-2a-2b.pdf" target="_blank" rel="noopener">Form ADV Part 2A &amp; 2B</a>
+        <a onclick="showPage('disclosures')" style="cursor:pointer">Important Disclosures</a><a href="assets/disclosures/fieldstone-form-adv-part-2a-2b.pdf" target="_blank" rel="noopener">Form ADV Part 2A &amp; 2B</a>
         <a href="assets/disclosures/fieldstone-privacy-policy.pdf" target="_blank" rel="noopener">Privacy Policy</a>
         <a href="mailto:noah@fieldstone-advisory.com">noah@fieldstone-advisory.com</a>
       </div>
     </div>
     <div class="footer-legal">
-      <p>Fieldstone Advisory, LLC is a registered investment adviser in the State of Texas. Registration does not imply a certain level of skill or training. This website is for informational purposes only and does not constitute an offer to sell, or a solicitation of an offer to buy, any security, and it is not investment, legal, or tax advice. Advisory services are offered only to clients pursuant to a written agreement.</p>
+      <p>Fieldstone Advisory, LLC is a registered investment adviser in the State of Texas. Registration does not imply a certain level of skill or training. This website is for general information only. It is not an offer to sell or a solicitation of an offer to buy any security, and it is not personalized investment, legal, accounting, or tax advice. See <a class="disc-link" onclick="showPage('disclosures')">Important Disclosures</a>.</p>
       <p>&copy; 2026 Fieldstone Advisory, LLC. All rights reserved.</p>
     </div>
   </div>
@@ -1051,9 +1066,9 @@ img,video{max-width:100%;height:auto;}
     <div class="footer-grid">
       <div class="footer-col"><span class="footer-word">Fieldstone Advisory</span><p>An independent, fee-only portfolio management firm based in Austin, Texas.</p><div class="footer-addr">5209 Burnet Road, Suite 200<br>Austin, TX 78756</div></div>
       <div class="footer-col"><h4>Site</h4><a onclick="showPage('home')" style="cursor:pointer">Home</a><a onclick="showPage('about')" style="cursor:pointer">About</a><a onclick="showPage('portfolio')" style="cursor:pointer">Portfolio Management</a><a onclick="showPage('planning')" style="cursor:pointer">Planning</a><a onclick="showPage('insights')" style="cursor:pointer">Insights</a><a onclick="showPage('resources')" style="cursor:pointer">Partners</a><a onclick="showPage('contact')" style="cursor:pointer">Contact</a></div>
-      <div class="footer-col"><h4>Disclosures</h4><a href="assets/disclosures/fieldstone-form-adv-part-2a-2b.pdf" target="_blank" rel="noopener">Form ADV Part 2A &amp; 2B</a><a href="assets/disclosures/fieldstone-privacy-policy.pdf" target="_blank" rel="noopener">Privacy Policy</a><a href="mailto:noah@fieldstone-advisory.com">noah@fieldstone-advisory.com</a></div>
+      <div class="footer-col"><h4>Disclosures</h4><a onclick="showPage('disclosures')" style="cursor:pointer">Important Disclosures</a><a href="assets/disclosures/fieldstone-form-adv-part-2a-2b.pdf" target="_blank" rel="noopener">Form ADV Part 2A &amp; 2B</a><a href="assets/disclosures/fieldstone-privacy-policy.pdf" target="_blank" rel="noopener">Privacy Policy</a><a href="mailto:noah@fieldstone-advisory.com">noah@fieldstone-advisory.com</a></div>
     </div>
-    <div class="footer-legal"><p>Fieldstone Advisory, LLC is a registered investment adviser in the State of Texas. Registration does not imply a certain level of skill or training. This website is for informational purposes only and does not constitute investment, legal, or tax advice. Actual timelines and steps may vary based on individual circumstances.</p><p>&copy; 2026 Fieldstone Advisory, LLC. All rights reserved.</p></div>
+    <div class="footer-legal"><p>Fieldstone Advisory, LLC is a registered investment adviser in the State of Texas. Registration does not imply a certain level of skill or training. This website is for general information only. It is not an offer to sell or a solicitation of an offer to buy any security, and it is not personalized investment, legal, accounting, or tax advice. See <a class="disc-link" onclick="showPage('disclosures')">Important Disclosures</a>.</p><p>&copy; 2026 Fieldstone Advisory, LLC. All rights reserved.</p></div>
   </div>
 </footer>
 </div>
@@ -1184,9 +1199,9 @@ img,video{max-width:100%;height:auto;}
     <div class="footer-grid">
       <div class="footer-col"><span class="footer-word">Fieldstone Advisory</span><p>An independent, fee-only portfolio management firm based in Austin, Texas.</p><div class="footer-addr">5209 Burnet Road, Suite 200<br>Austin, TX 78756</div></div>
       <div class="footer-col"><h4>Site</h4><a onclick="showPage('home')" style="cursor:pointer">Home</a><a onclick="showPage('about')" style="cursor:pointer">About</a><a onclick="showPage('portfolio')" style="cursor:pointer">Portfolio Management</a><a onclick="showPage('planning')" style="cursor:pointer">Planning</a><a onclick="showPage('insights')" style="cursor:pointer">Insights</a><a onclick="showPage('resources')" style="cursor:pointer">Partners</a><a onclick="showPage('contact')" style="cursor:pointer">Contact</a></div>
-      <div class="footer-col"><h4>Disclosures</h4><a href="assets/disclosures/fieldstone-form-adv-part-2a-2b.pdf" target="_blank" rel="noopener">Form ADV Part 2A &amp; 2B</a><a href="assets/disclosures/fieldstone-privacy-policy.pdf" target="_blank" rel="noopener">Privacy Policy</a><a href="mailto:noah@fieldstone-advisory.com">noah@fieldstone-advisory.com</a></div>
+      <div class="footer-col"><h4>Disclosures</h4><a onclick="showPage('disclosures')" style="cursor:pointer">Important Disclosures</a><a href="assets/disclosures/fieldstone-form-adv-part-2a-2b.pdf" target="_blank" rel="noopener">Form ADV Part 2A &amp; 2B</a><a href="assets/disclosures/fieldstone-privacy-policy.pdf" target="_blank" rel="noopener">Privacy Policy</a><a href="mailto:noah@fieldstone-advisory.com">noah@fieldstone-advisory.com</a></div>
     </div>
-    <div class="footer-legal"><p>Fieldstone Advisory, LLC is a registered investment adviser in the State of Texas. Registration does not imply a certain level of skill or training. This website is for informational purposes only and does not constitute investment, legal, or tax advice. Actual timelines and steps may vary based on individual circumstances.</p><p>&copy; 2026 Fieldstone Advisory, LLC. All rights reserved.</p></div>
+    <div class="footer-legal"><p>Fieldstone Advisory, LLC is a registered investment adviser in the State of Texas. Registration does not imply a certain level of skill or training. This website is for general information only. It is not an offer to sell or a solicitation of an offer to buy any security, and it is not personalized investment, legal, accounting, or tax advice. See <a class="disc-link" onclick="showPage('disclosures')">Important Disclosures</a>.</p><p>&copy; 2026 Fieldstone Advisory, LLC. All rights reserved.</p></div>
   </div>
 </footer>
 </div>
@@ -1242,6 +1257,7 @@ img,video{max-width:100%;height:auto;}
         <a class="resource-card" href="https://am.jpmorgan.com/us/en/asset-management/per/insights/" target="_blank" rel="noopener"><div class="resource-cat">Market research</div><h4>J.P. Morgan Asset Management</h4><p>Guide to the Markets and long-term capital market assumptions.</p><div class="resource-arrow">Visit →</div></a>
         <a class="resource-card" href="https://www.taxnotes.com/research/federal/reference-tables" target="_blank" rel="noopener"><div class="resource-cat">Tax reference</div><h4>Tax Notes Federal Reference Tables</h4><p>Current and historical federal tax brackets, contribution limits, and planning reference data.</p><div class="resource-arrow">Visit →</div></a>
       </div>
+      <p class="disc-note">External resources, research, and calculators are provided by third parties for general information and illustration. They do not imply endorsement or affiliation. Calculator results depend on the inputs and assumptions used and are not personalized advice. Fieldstone does not control third-party content or guarantee its accuracy. See <a class="disc-link" onclick="showPage('disclosures')">Important Disclosures</a>.</p>
     </div>
   </section>
 </main>
@@ -1250,9 +1266,9 @@ img,video{max-width:100%;height:auto;}
     <div class="footer-grid">
       <div class="footer-col"><span class="footer-word">Fieldstone Advisory</span><p>An independent, fee-only portfolio management firm based in Austin, Texas.</p><div class="footer-addr">5209 Burnet Road, Suite 200<br>Austin, TX 78756</div></div>
       <div class="footer-col"><h4>Site</h4><a onclick="showPage('home')" style="cursor:pointer">Home</a><a onclick="showPage('about')" style="cursor:pointer">About</a><a onclick="showPage('portfolio')" style="cursor:pointer">Portfolio Management</a><a onclick="showPage('planning')" style="cursor:pointer">Planning</a><a onclick="showPage('insights')" style="cursor:pointer">Insights</a><a onclick="showPage('resources')" style="cursor:pointer">Partners</a><a onclick="showPage('contact')" style="cursor:pointer">Contact</a></div>
-      <div class="footer-col"><h4>Disclosures</h4><a href="assets/disclosures/fieldstone-form-adv-part-2a-2b.pdf" target="_blank" rel="noopener">Form ADV Part 2A &amp; 2B</a><a href="assets/disclosures/fieldstone-privacy-policy.pdf" target="_blank" rel="noopener">Privacy Policy</a><a href="mailto:noah@fieldstone-advisory.com">noah@fieldstone-advisory.com</a></div>
+      <div class="footer-col"><h4>Disclosures</h4><a onclick="showPage('disclosures')" style="cursor:pointer">Important Disclosures</a><a href="assets/disclosures/fieldstone-form-adv-part-2a-2b.pdf" target="_blank" rel="noopener">Form ADV Part 2A &amp; 2B</a><a href="assets/disclosures/fieldstone-privacy-policy.pdf" target="_blank" rel="noopener">Privacy Policy</a><a href="mailto:noah@fieldstone-advisory.com">noah@fieldstone-advisory.com</a></div>
     </div>
-    <div class="footer-legal"><p>Fieldstone Advisory, LLC is a registered investment adviser in the State of Texas. External links are provided for informational purposes only. Fieldstone does not endorse third-party content.</p><p>&copy; 2026 Fieldstone Advisory, LLC. All rights reserved.</p></div>
+    <div class="footer-legal"><p>Fieldstone Advisory, LLC is a registered investment adviser in the State of Texas. Registration does not imply a certain level of skill or training. This website is for general information only. It is not an offer to sell or a solicitation of an offer to buy any security, and it is not personalized investment, legal, accounting, or tax advice. See <a class="disc-link" onclick="showPage('disclosures')">Important Disclosures</a>.</p><p>&copy; 2026 Fieldstone Advisory, LLC. All rights reserved.</p></div>
   </div>
 </footer>
 </div>
@@ -1274,6 +1290,7 @@ img,video{max-width:100%;height:auto;}
         <div class="logo-chip"><div class="logo-icon logo-vanilla"><img src="assets/logos/vanilla.svg" alt="Vanilla"></div><div class="logo-name">Vanilla</div></div>
       </div>
     </div>
+    <div class="wrap"><p class="disc-note">Platform names and logos belong to their respective owners and are shown to identify software Fieldstone uses. Their use does not imply that those companies sponsor or endorse Fieldstone. See <a class="disc-link" onclick="showPage('disclosures')">Important Disclosures</a>.</p></div>
   </section>
   <section class="network-section">
     <div class="wrap">
@@ -1287,7 +1304,7 @@ img,video{max-width:100%;height:auto;}
         <div class="network-card"><div class="network-bar"></div><h4>Lending &amp; Banking</h4><p>Private banking and lending relationships for situations involving concentrated positions, securities-backed lending, jumbo financing, or liquidity needs that intersect with the investment portfolio.</p></div>
         <div class="network-card"><div class="network-bar"></div><h4>Other Specialists</h4><p>From executive benefits consultants to charitable giving advisors — when a client's situation calls for a specialist, we have a process for finding and vetting the right one.</p></div>
       </div>
-      <div class="network-note"><p>We don't receive referral fees or compensation from any professional in our network. Every introduction is made because we believe it's the right one for the client.</p></div>
+      <div class="network-note"><p>We don't receive referral fees or compensation from any professional in our network. Every introduction is made because we believe it's the right one for the client. These relationships do not guarantee that any service will be available or suitable for any client.</p></div>
     </div>
   </section>
 </main>
@@ -1296,9 +1313,9 @@ img,video{max-width:100%;height:auto;}
     <div class="footer-grid">
       <div class="footer-col"><span class="footer-word">Fieldstone Advisory</span><p>An independent, fee-only portfolio management firm based in Austin, Texas.</p><div class="footer-addr">5209 Burnet Road, Suite 200<br>Austin, TX 78756</div></div>
       <div class="footer-col"><h4>Site</h4><a onclick="showPage('home')" style="cursor:pointer">Home</a><a onclick="showPage('about')" style="cursor:pointer">About</a><a onclick="showPage('portfolio')" style="cursor:pointer">Portfolio Management</a><a onclick="showPage('planning')" style="cursor:pointer">Planning</a><a onclick="showPage('insights')" style="cursor:pointer">Insights</a><a onclick="showPage('resources')" style="cursor:pointer">Partners</a><a onclick="showPage('contact')" style="cursor:pointer">Contact</a></div>
-      <div class="footer-col"><h4>Disclosures</h4><a href="assets/disclosures/fieldstone-form-adv-part-2a-2b.pdf" target="_blank" rel="noopener">Form ADV Part 2A &amp; 2B</a><a href="assets/disclosures/fieldstone-privacy-policy.pdf" target="_blank" rel="noopener">Privacy Policy</a><a href="mailto:noah@fieldstone-advisory.com">noah@fieldstone-advisory.com</a></div>
+      <div class="footer-col"><h4>Disclosures</h4><a onclick="showPage('disclosures')" style="cursor:pointer">Important Disclosures</a><a href="assets/disclosures/fieldstone-form-adv-part-2a-2b.pdf" target="_blank" rel="noopener">Form ADV Part 2A &amp; 2B</a><a href="assets/disclosures/fieldstone-privacy-policy.pdf" target="_blank" rel="noopener">Privacy Policy</a><a href="mailto:noah@fieldstone-advisory.com">noah@fieldstone-advisory.com</a></div>
     </div>
-    <div class="footer-legal"><p>Fieldstone Advisory, LLC is a registered investment adviser in the State of Texas. Professional network relationships do not constitute a guarantee of services and Fieldstone does not receive compensation for referrals.</p><p>&copy; 2026 Fieldstone Advisory, LLC. All rights reserved.</p></div>
+    <div class="footer-legal"><p>Fieldstone Advisory, LLC is a registered investment adviser in the State of Texas. Registration does not imply a certain level of skill or training. This website is for general information only. It is not an offer to sell or a solicitation of an offer to buy any security, and it is not personalized investment, legal, accounting, or tax advice. See <a class="disc-link" onclick="showPage('disclosures')">Important Disclosures</a>.</p><p>&copy; 2026 Fieldstone Advisory, LLC. All rights reserved.</p></div>
   </div>
 </footer>
 </div>
@@ -1332,6 +1349,7 @@ img,video{max-width:100%;height:auto;}
         </a>
       </div>
       <div class="login-note">Having trouble? Contact us at <a href="mailto:noah@fieldstone-advisory.com" style="color:var(--forest);border-bottom:1px solid rgba(28,66,32,.3)">noah@fieldstone-advisory.com</a> and we'll help you get sorted.</div>
+      <p class="disc-note">Third-party platform links are provided for client convenience. Each platform is operated by its owner and governed by its own terms and privacy policy. Fieldstone is not responsible for their content or availability.</p>
     </div>
   </section>
 </main>
@@ -1340,9 +1358,9 @@ img,video{max-width:100%;height:auto;}
     <div class="footer-grid">
       <div class="footer-col"><span class="footer-word">Fieldstone Advisory</span><p>An independent, fee-only portfolio management firm based in Austin, Texas.</p><div class="footer-addr">5209 Burnet Road, Suite 200<br>Austin, TX 78756</div></div>
       <div class="footer-col"><h4>Site</h4><a onclick="showPage('home')" style="cursor:pointer">Home</a><a onclick="showPage('about')" style="cursor:pointer">About</a><a onclick="showPage('portfolio')" style="cursor:pointer">Portfolio Management</a><a onclick="showPage('planning')" style="cursor:pointer">Planning</a><a onclick="showPage('insights')" style="cursor:pointer">Insights</a><a onclick="showPage('resources')" style="cursor:pointer">Partners</a><a onclick="showPage('contact')" style="cursor:pointer">Contact</a></div>
-      <div class="footer-col"><h4>Disclosures</h4><a href="assets/disclosures/fieldstone-form-adv-part-2a-2b.pdf" target="_blank" rel="noopener">Form ADV Part 2A &amp; 2B</a><a href="assets/disclosures/fieldstone-privacy-policy.pdf" target="_blank" rel="noopener">Privacy Policy</a><a href="mailto:noah@fieldstone-advisory.com">noah@fieldstone-advisory.com</a></div>
+      <div class="footer-col"><h4>Disclosures</h4><a onclick="showPage('disclosures')" style="cursor:pointer">Important Disclosures</a><a href="assets/disclosures/fieldstone-form-adv-part-2a-2b.pdf" target="_blank" rel="noopener">Form ADV Part 2A &amp; 2B</a><a href="assets/disclosures/fieldstone-privacy-policy.pdf" target="_blank" rel="noopener">Privacy Policy</a><a href="mailto:noah@fieldstone-advisory.com">noah@fieldstone-advisory.com</a></div>
     </div>
-    <div class="footer-legal"><p>Fieldstone Advisory, LLC is a registered investment adviser in the State of Texas. Third-party platform links are provided for client convenience. Fieldstone is not responsible for the content or availability of external platforms.</p><p>&copy; 2026 Fieldstone Advisory, LLC. All rights reserved.</p></div>
+    <div class="footer-legal"><p>Fieldstone Advisory, LLC is a registered investment adviser in the State of Texas. Registration does not imply a certain level of skill or training. This website is for general information only. It is not an offer to sell or a solicitation of an offer to buy any security, and it is not personalized investment, legal, accounting, or tax advice. See <a class="disc-link" onclick="showPage('disclosures')">Important Disclosures</a>.</p><p>&copy; 2026 Fieldstone Advisory, LLC. All rights reserved.</p></div>
   </div>
 </footer>
 </div>
@@ -1393,19 +1411,76 @@ img,video{max-width:100%;height:auto;}
     <div class="footer-grid">
       <div class="footer-col"><span class="footer-word">Fieldstone Advisory</span><p>An independent, fee-only portfolio management firm based in Austin, Texas.</p><div class="footer-addr">5209 Burnet Road, Suite 200<br>Austin, TX 78756</div></div>
       <div class="footer-col"><h4>Site</h4><a onclick="showPage('home')" style="cursor:pointer">Home</a><a onclick="showPage('about')" style="cursor:pointer">About</a><a onclick="showPage('portfolio')" style="cursor:pointer">Portfolio Management</a><a onclick="showPage('planning')" style="cursor:pointer">Planning</a><a onclick="showPage('insights')" style="cursor:pointer">Insights</a><a onclick="showPage('resources')" style="cursor:pointer">Partners</a><a onclick="showPage('contact')" style="cursor:pointer">Contact</a></div>
-      <div class="footer-col"><h4>Disclosures</h4><a href="assets/disclosures/fieldstone-form-adv-part-2a-2b.pdf" target="_blank" rel="noopener">Form ADV Part 2A &amp; 2B</a><a href="assets/disclosures/fieldstone-privacy-policy.pdf" target="_blank" rel="noopener">Privacy Policy</a><a href="mailto:noah@fieldstone-advisory.com">noah@fieldstone-advisory.com</a></div>
+      <div class="footer-col"><h4>Disclosures</h4><a onclick="showPage('disclosures')" style="cursor:pointer">Important Disclosures</a><a href="assets/disclosures/fieldstone-form-adv-part-2a-2b.pdf" target="_blank" rel="noopener">Form ADV Part 2A &amp; 2B</a><a href="assets/disclosures/fieldstone-privacy-policy.pdf" target="_blank" rel="noopener">Privacy Policy</a><a href="mailto:noah@fieldstone-advisory.com">noah@fieldstone-advisory.com</a></div>
     </div>
-    <div class="footer-legal"><p>Fieldstone Advisory, LLC is a registered investment adviser in the State of Texas. Registration does not imply a certain level of skill or training. This website is for informational purposes only and does not constitute an offer to sell, or a solicitation of an offer to buy, any security. Advisory services are offered only to clients pursuant to a written agreement.</p><p>&copy; 2026 Fieldstone Advisory, LLC. All rights reserved.</p></div>
+    <div class="footer-legal"><p>Fieldstone Advisory, LLC is a registered investment adviser in the State of Texas. Registration does not imply a certain level of skill or training. This website is for general information only. It is not an offer to sell or a solicitation of an offer to buy any security, and it is not personalized investment, legal, accounting, or tax advice. See <a class="disc-link" onclick="showPage('disclosures')">Important Disclosures</a>.</p><p>&copy; 2026 Fieldstone Advisory, LLC. All rights reserved.</p></div>
   </div>
 </footer>
 </div>
+
+<!-- ===================== IMPORTANT DISCLOSURES ===================== -->
+<div class="page" id="page-disclosures">
+<main>
+  <div class="dark-hero">
+    <div class="wrap">
+      <div class="eyebrow light eyebrow-header">Important Disclosures</div>
+    </div>
+  </div>
+  <section class="disclosures-section">
+    <div class="wrap disc-wrap">
+      <p class="disc-updated">Last updated December 21, 2026</p>
+      <div class="disc-block">
+        <h3>Registration</h3>
+        <p>Fieldstone Advisory, LLC (&ldquo;Fieldstone&rdquo;) is an investment adviser registered with the Texas State Securities Board. Registration does not imply a certain level of skill or training. Fieldstone may transact business only in states where it is registered, has made a notice filing, or qualifies for an exemption or exclusion from registration.</p>
+      </div>
+      <div class="disc-block">
+        <h3>General information</h3>
+        <p>This website provides general information about Fieldstone and its services. It is not an offer to sell or a solicitation of an offer to buy any security, and it is not personalized investment, legal, accounting, or tax advice. Fieldstone provides advice only to clients under a written agreement. Using this site, submitting a form, or contacting us does not create an advisory relationship. Timelines, steps, and fees described on this site are general and may vary with individual circumstances.</p>
+        <p>Fieldstone&rsquo;s <a href="assets/disclosures/fieldstone-form-adv-part-2a-2b.pdf" target="_blank" rel="noopener">Form ADV Part 2A and 2B</a> describe its business, services, and fees. A copy is also available on request at <a href="mailto:noah@fieldstone-advisory.com">noah@fieldstone-advisory.com</a>. Fieldstone&rsquo;s <a href="assets/disclosures/fieldstone-privacy-policy.pdf" target="_blank" rel="noopener">Privacy Policy</a> describes how it handles personal information.</p>
+      </div>
+      <div class="disc-block">
+        <h3>Contacting us</h3>
+        <p>Please do not send account numbers, Social Security numbers, or other sensitive information through the website forms or by standard email.</p>
+      </div>
+      <div class="disc-block">
+        <h3>Timeliness of content</h3>
+        <p>Letters, articles, and other commentary reflect views as of the date published and may no longer reflect current conditions or positions. They are not a substitute for personalized advice.</p>
+      </div>
+      <div class="disc-block">
+        <h3>Third-party links and resources</h3>
+        <p>Links to other websites, research, and tools are provided for convenience and general information only. They do not imply any affiliation with, or endorsement, sponsorship, or promotion of, the third party or its content. Fieldstone does not control these sites and is not responsible for their content, accuracy, availability, or privacy practices. They are governed by their own terms and policies, and you use them at your own risk. Fieldstone makes no representation about the accuracy, timeliness, or completeness of information prepared by third parties.</p>
+        <p>Names, logos, and trademarks of third-party platforms, including Altruist, eMoney, and Vanilla, belong to their respective owners. They are shown only to identify software and services Fieldstone uses, and their use does not imply that those companies sponsor or endorse Fieldstone.</p>
+      </div>
+      <div class="disc-block">
+        <h3>Calculators and tools</h3>
+        <p>Calculators and planning tools on or linked from this site are for illustration only. Results depend on the information and assumptions entered, and they are not predictions, recommendations, or personalized advice.</p>
+      </div>
+      <div class="disc-block">
+        <h3>Investment risk</h3>
+        <p>Investing involves risk, including the possible loss of principal. Past performance does not guarantee future results, and no investment strategy can ensure a profit or protect against loss. Indexes and historical data shown or linked here are unmanaged, cannot be invested in directly, and do not represent the performance of any Fieldstone portfolio.</p>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-col"><span class="footer-word">Fieldstone Advisory</span><p>An independent, fee-only portfolio management firm based in Austin, Texas.</p><div class="footer-addr">5209 Burnet Road, Suite 200<br>Austin, TX 78756</div></div>
+      <div class="footer-col"><h4>Site</h4><a onclick="showPage('home')" style="cursor:pointer">Home</a><a onclick="showPage('about')" style="cursor:pointer">About</a><a onclick="showPage('portfolio')" style="cursor:pointer">Portfolio Management</a><a onclick="showPage('planning')" style="cursor:pointer">Planning</a><a onclick="showPage('insights')" style="cursor:pointer">Insights</a><a onclick="showPage('resources')" style="cursor:pointer">Partners</a><a onclick="showPage('contact')" style="cursor:pointer">Contact</a></div>
+      <div class="footer-col"><h4>Disclosures</h4><a onclick="showPage('disclosures')" style="cursor:pointer">Important Disclosures</a><a href="assets/disclosures/fieldstone-form-adv-part-2a-2b.pdf" target="_blank" rel="noopener">Form ADV Part 2A &amp; 2B</a><a href="assets/disclosures/fieldstone-privacy-policy.pdf" target="_blank" rel="noopener">Privacy Policy</a><a href="mailto:noah@fieldstone-advisory.com">noah@fieldstone-advisory.com</a></div>
+    </div>
+    <div class="footer-legal"><p>Fieldstone Advisory, LLC is a registered investment adviser in the State of Texas. Registration does not imply a certain level of skill or training. This website is for general information only. It is not an offer to sell or a solicitation of an offer to buy any security, and it is not personalized investment, legal, accounting, or tax advice. See <a class="disc-link" onclick="showPage('disclosures')">Important Disclosures</a>.</p><p>&copy; 2026 Fieldstone Advisory, LLC. All rights reserved.</p></div>
+  </div>
+</footer>
+</div>
+
 
 <!-- EXTERNAL LINK NOTICE -->
 <div class="extlink-overlay" id="extlink-overlay" role="dialog" aria-modal="true" aria-labelledby="extlink-title">
   <div class="extlink-modal">
     <div class="extlink-mark" aria-hidden="true"></div>
     <h3 id="extlink-title">You're leaving fieldstone-advisory.com</h3>
-    <p>This link goes to a third-party site that Fieldstone doesn't control or endorse.</p>
+    <p>This link goes to a third-party site that Fieldstone doesn't control or endorse. Its content, terms, and privacy practices are its own.</p>
     <p class="extlink-url" id="extlink-url"></p>
     <div class="extlink-actions">
       <button type="button" class="btn-outline" id="extlink-cancel">Cancel</button>
@@ -1415,7 +1490,7 @@ img,video{max-width:100%;height:auto;}
 </div>
 
 <script>
-const pages=['about','home','portfolio','planning','insights','resources','login','contact'];
+const pages=['about','home','portfolio','planning','insights','resources','login','contact','disclosures'];
 const navMap={about:'nav-about',home:'nav-home',portfolio:'nav-portfolio',planning:'nav-planning',insights:'nav-insights',resources:'nav-resources',login:'nav-login',contact:'nav-contact'};
 
 /* Spam guard: bots submit within a moment of a page appearing; people take longer. */
